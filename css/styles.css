@@ -248,10 +248,24 @@ footer .footerLogo{
 .sustainability{
   display:flex;
   flex-direction: column;
+  align-items: center;
 }
 .sustainability .sustainabilityContent{
   display: flex;
   flex-direction: row;
+}
+.sustainability .sustainabilityContent ul{
+  list-style-type: none;
+}
+.sustainability .sustainabilityContent ul li{
+  display:flex;
+  flex-direction: column;
+}
+.sustainability .sustainabilityContent ul li .textHeading{
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width:100%;
 }
 /*End of sustainability*/
 /* Forms */
@@ -287,6 +301,7 @@ textarea {
     max-width: 767px;
     
   }
+  
 }
 
 /* ==========================================================================
