@@ -244,7 +244,16 @@ footer .footerLogo{
   display: block;
   margin: 0 auto;
 }
-
+/*This is Allison's Sustainability*/
+.sustainability{
+  display:flex;
+  flex-direction: column;
+}
+.sustainability .sustainabilityContent{
+  display: flex;
+  flex-direction: row;
+}
+/*End of sustainability*/
 /* Forms */
 input,
 textarea {
